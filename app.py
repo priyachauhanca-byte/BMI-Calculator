@@ -21,7 +21,7 @@ if st.button("Calculate BMI"):
     st.write(f"{name}, with your weight {wt} and height {ht}, your BMI is:{bmi}")
 
 
-prompt = f"With the following BMI {bmi} of {name} who's gender is {gender} and age is {age} , analyze as an nutritonist expert and give your analysis in less than 100 words"
+prompt = "Analyze as an nutritionist expert and suggest the diet according to the BMI in less than 200 words"
 
 response = client.chat.completions.create(
     model = "nvidia/nemotron-3.5-super-vl-120b-a12b",
